@@ -21,7 +21,7 @@ An experiment: a fraud model and eight written rules look at the same payment. W
 | Sent to a person | | 203 |
 
 - **The combination raises fewer false alarms and misses more fraud.** On the whole, it is not the better detector here.
-- **What the rules give is a guarantee.** A payment to a sanctioned country is always refused, whatever the model thinks. The model alone got 3 of 1,000 such decisions wrong.
+- **What the rules give is a guarantee.** A payment to a sanctioned country is always refused, whatever the model thinks. A hard rule applied to 16 of the 1,000 payments, and the model alone would have let 3 of those through.
 - 203 payments go to a person, and count as "not fraud" in this table. With good reviewers, the recall would be higher.
 - The probabilities are calibrated on the training rows, which makes them too sure of themselves (expected calibration error 0.10). Rows of their own would be the right way.
 
