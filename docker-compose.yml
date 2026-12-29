@@ -9,7 +9,7 @@ services:
       - "8000:8000"
     environment:
       - DATABASE_URL=sqlite:///./neurosymbolic.db
-      - SECRET_KEY=production-secure-neurosymbolic-key-2026
+      - SECRET_KEY=${SECRET_KEY:?set SECRET_KEY in .env}
     volumes:
       - ./ml/artifacts:/app/ml/artifacts
       - ./knowledge_base:/app/knowledge_base
